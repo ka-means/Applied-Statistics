@@ -1,8 +1,6 @@
 # Applied Statistics – Coursework Repository
 
-This repository contains a collection of assignments completed for the Applied Statistics course in the Master’s in Business Analytics & Data Science program at Pontificia Universidad Católica de Chile.
-
-The work includes practical statistical analyses applied to real-world datasets, such as:
+This repository contains a collection of assignments personally developed by me as part of the Applied Statistics course in the Master’s in Business Analytics & Data Science program at Pontificia Universidad Católica de Chile. All coursework was proposed in an academic context by the university, and the content and analyses are written in Spanish.
 
 ---
 
@@ -28,7 +26,7 @@ The work includes practical statistical analyses applied to real-world datasets,
 ---
 
 ## Objective
-To demonstrate applied statistical methods for survival data and longitudinal mixed-effects modeling as part of the academic requirements of the program.
+To demonstrate applied statistical methods for survival data and longitudinal mixed-effects modeling as part of academic coursework requirements.
 
 ---
 
